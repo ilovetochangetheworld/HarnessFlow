@@ -1,0 +1,34 @@
+{
+  "name": "harnessflow",
+  "version": "0.1.0",
+  "description": "Open workflow runtime for AI coding harnesses.",
+  "type": "module",
+  "bin": {
+    "harnessflow": "bin/harnessflow.mjs"
+  },
+  "scripts": {
+    "check": "node --check bin/harnessflow.mjs",
+    "doctor:self": "node bin/harnessflow.mjs doctor .",
+    "route": "node bin/harnessflow.mjs route"
+  },
+  "files": [
+    "bin/",
+    "templates/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai",
+    "coding",
+    "harness",
+    "workflow",
+    "context-engineering",
+    "agents"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

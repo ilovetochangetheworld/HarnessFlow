@@ -1,0 +1,15 @@
+{
+  "id": "workflow-self-optimization",
+  "name": "Workflow Self Optimization",
+  "version": "0.1.0",
+  "description": "Proposal-first workflow improvement loop.",
+  "rules": [
+    "rules/self-optimization.md"
+  ],
+  "gates": [
+    "gates/change-safety.md"
+  ],
+  "hooks": [
+    "hooks/improvement-candidate.md"
+  ]
+}

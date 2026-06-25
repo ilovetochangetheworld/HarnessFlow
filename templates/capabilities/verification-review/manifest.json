@@ -1,0 +1,15 @@
+{
+  "id": "verification-review",
+  "name": "Verification Review",
+  "version": "0.1.0",
+  "description": "Evidence-first review flow for implementation batches.",
+  "rules": [
+    "rules/review.md"
+  ],
+  "gates": [
+    "gates/review.md"
+  ],
+  "hooks": [
+    "hooks/evidence-reminder.md"
+  ]
+}

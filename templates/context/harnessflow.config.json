@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "enabledCapabilities": [
+    "sdd-core"
+  ],
+  "profiles": [],
+  "hooks": {
+    "forbiddenStaticImports": [],
+    "sharedModulePaths": [],
+    "guardRules": []
+  }
+}

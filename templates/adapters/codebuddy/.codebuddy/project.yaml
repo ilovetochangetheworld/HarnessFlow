@@ -1,0 +1,20 @@
+schema: harnessflow
+
+workflow:
+  core: ".context"
+  plan: ".openspec/plan.md"
+  default_context:
+    - ".context/context-snapshot.md"
+    - ".context/rules/global.md"
+    - ".context/summaries/current-task.summary.md"
+
+adapters:
+  codebuddy:
+    command_directory: ".codebuddy/commands"
+    agent_directory: ".codebuddy/agents"
+    rule_source: ".context"
+
+multi_agent:
+  creation_strategy: on-demand
+  threshold: L
+  handoff_template: ".context/templates/agent-handoff.md"

@@ -1,0 +1,15 @@
+{
+  "id": "multi-agent",
+  "name": "Multi Agent Coordination",
+  "version": "0.1.0",
+  "description": "Role contracts, handoff requirements, and escalation rules for on-demand subagents.",
+  "rules": [
+    "rules/coordination.md"
+  ],
+  "gates": [
+    "gates/handoff.md"
+  ],
+  "hooks": [
+    "hooks/handoff-check.md"
+  ]
+}

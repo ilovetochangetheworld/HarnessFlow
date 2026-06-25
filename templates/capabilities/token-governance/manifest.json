@@ -1,0 +1,15 @@
+{
+  "id": "token-governance",
+  "name": "Token Governance",
+  "version": "0.1.0",
+  "description": "Local token estimation, default context budgets, and cache-friendly context structure.",
+  "rules": [
+    "rules/token-budget.md"
+  ],
+  "gates": [
+    "gates/context-budget.md"
+  ],
+  "hooks": [
+    "hooks/token-audit.md"
+  ]
+}

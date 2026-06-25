@@ -1,0 +1,18 @@
+{
+  "id": "sdd-core",
+  "name": "Spec Driven Development Core",
+  "version": "0.1.0",
+  "description": "Generic proposal, specification, plan, implementation, verification, and archive workflow.",
+  "rules": [
+    "rules/sdd.md"
+  ],
+  "gates": [
+    "gates/planning.md",
+    "gates/implementation.md",
+    "gates/verification.md",
+    "gates/archive.md"
+  ],
+  "hooks": [
+    "hooks/grounding.md"
+  ]
+}
